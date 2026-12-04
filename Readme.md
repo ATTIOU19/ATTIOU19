@@ -7,9 +7,9 @@
 </p>
 
 <details>
-  <summary><b>English version 🇬🇧</b></summary>
+  <summary><b>English profile 🇬🇧</b></summary>
 
-Ali is a mathematics and artificial intelligence enthusiast from Benin, working at the intersection of Machine Learning, Computer Vision, applied mathematics and digital education. His projects include PaluScope, a blood-smear quality analysis prototype, a 360° image stitching pipeline, and vehicle detection and tracking. His ambition is to contribute to accessible and useful AI development in Africa.
+Narcisse is a mathematics and artificial intelligence enthusiast from Benin, working at the intersection of Machine Learning, Computer Vision, applied mathematics and digital education. His projects include PaluScope, a blood-smear quality analysis prototype, a 360° image stitching pipeline, and vehicle detection and tracking. His ambition is to contribute to accessible and useful AI development in Africa.
 
 </details>
 
@@ -18,15 +18,15 @@ Ali is a mathematics and artificial intelligence enthusiast from Benin, working 
 ## <code>whoami</code>
 
 ```python
-class Ali:
-    name = "Ali"
+class Narcisse:
+    name = "Narcisse"
     alias = "AI & Mathematics Enthusiast"
 
     role = "AI Developer | EdTech Entrepreneur"
 
-    location = "Bénin 🇧🇯"
+    location = "Benin 🇧🇯"
 
-    education = "Licence en Mathématiques Fondamentales"
+    education = "Bachelor's Degree in Fundamental Mathematics"
 
     focus = [
         "Machine Learning & Deep Learning",
@@ -44,25 +44,24 @@ class Ali:
         "Robotics & TinyML"
     ]
 
-    goal = "Contribuer au développement de l'intelligence artificielle en Afrique"
+    goal = "Contribute to the development of artificial intelligence in Africa"
 ```
 
-Passionné par les mathématiques et l'intelligence artificielle, je m'intéresse à la conception de solutions technologiques permettant de résoudre des problèmes concrets. Mon travail se situe à l'intersection des mathématiques appliquées, du Machine Learning, de la vision par ordinateur et de l'éducation numérique. Je développe également des projets visant à rendre les mathématiques et l'intelligence artificielle plus accessibles aux jeunes Africains.
+Passionate about mathematics and artificial intelligence, I am interested in designing technological solutions that address practical problems. My work sits at the intersection of applied mathematics, Machine Learning, Computer Vision and digital education. I also develop projects intended to make mathematics and artificial intelligence more accessible to young Africans.
 
 ---
 
-## 🛠️ Stack & compétences
+## 🛠️ Stack & Skills
 
-### Languages
+### Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330" alt="JavaScript">
 </p>
 
-### Intelligence artificielle & Machine Learning
+### Artificial Intelligence & Machine Learning
 
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
@@ -71,7 +70,7 @@ Passionné par les mathématiques et l'intelligence artificielle, je m'intéress
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
 </p>
 
-### Data Science & scientific computing
+### Data Science & Scientific Computing
 
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
@@ -79,14 +78,14 @@ Passionné par les mathématiques et l'intelligence artificielle, je m'intéress
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib">
 </p>
 
-### Data Visualization & BI
+### Data Visualization & Business Intelligence
 
 <p>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=323330" alt="Power BI">
 </p>
 
-### Outils de développement
+### Development Tools
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
@@ -98,7 +97,7 @@ Passionné par les mathématiques et l'intelligence artificielle, je m'intéress
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js">
 </p>
 
-**Fondements mathématiques :** `Mathematics` · `Probability & Statistics` · `Mathematical Optimization` · `Statistical Modeling` · `Applied Mathematics` · `Numerical Computing`
+**Mathematical foundations:** `Mathematics` · `Probability & Statistics` · `Mathematical Optimization` · `Statistical Modeling` · `Applied Mathematics` · `Numerical Computing`
 
 ---
 
@@ -106,99 +105,99 @@ Passionné par les mathématiques et l'intelligence artificielle, je m'intéress
 
 ### 🎓 Maths4World
 
-> Plateforme EdTech intelligente et multilingue dédiée à l'apprentissage des mathématiques pour les apprenants africains.
+> An intelligent, multilingual EdTech platform dedicated to mathematics learning for African students.
 
-**Problème :** rendre les explications mathématiques plus accessibles, contextualisées et adaptées aux apprenants africains.  
-**Objectif :** développer un assistant pédagogique par IA, des visualisations interactives, des exemples issus de situations réelles africaines et des parcours d'orientation STEM.  
-**Statut :** projet entrepreneurial fondé par Ali, actuellement en développement.
+**Problem:** Making mathematical explanations more accessible, contextual and relevant to African learners.  
+**Goal:** Develop an AI-powered learning assistant, interactive visualizations, real-world examples from African contexts and STEM orientation pathways.  
+**Status:** Entrepreneurial project founded by Narcisse and currently under development.
 
-**Technologies:** `IA pédagogique` · `Web` · `Multilinguisme`
+**Technologies:** `AI tutoring` · `Web` · `Multilingual systems`
 
-**Démonstration:** [maths4worldpro-app.vercel.app](https://maths4worldpro-app.vercel.app/)  
-**Repository:** <!-- À COMPLÉTER -->
+**Website:** [maths4worldpro-app.vercel.app](https://maths4worldpro-app.vercel.app/)  
+**Repository:** <!-- TO COMPLETE -->
 
 ---
 
 ### 🩸 PaluScope — Blood Smear Quality Analyzer
 
-> Prototype de recherche dédié à l'analyse de la qualité des frottis sanguins dans le contexte du paludisme.
+> A research prototype for analysing the quality of blood smears in the context of malaria.
 
-**Problème :** identifier les images de mauvaise qualité et extraire des régions candidates à partir de frottis sanguins.  
-**Objectif :** assister l'analyse des images microscopiques avec des méthodes classiques de vision par ordinateur et construire une chaîne de traitement reproductible.
+**Problem:** Identifying low-quality images and extracting candidate regions from blood-smear images.  
+**Goal:** Support microscopy-image analysis with classical computer vision methods and build a reproducible processing pipeline.
 
 **Technologies:** `Python` · `OpenCV` · `NumPy` · `Pandas` · `scikit-image` · `Matplotlib` · `Streamlit`
 
-Le dépôt contient aussi une première étape de préparation de données et d'extraction de variables pour la phase de modélisation. PaluScope est un prototype de recherche et d'assistance : il ne constitue pas un dispositif médical certifié ni un système de diagnostic validé.
+The repository also contains an initial data-preparation and feature-extraction phase for subsequent modelling. PaluScope is a research and assistance prototype: it is not a certified medical device or a validated diagnostic system.
 
-**Démonstration:** [PaluScope sur Streamlit](https://paluscope.streamlit.app)  
-**Repository:** [Explorer PaluScope](https://github.com/ATTIOU19/PaluScope)
+**Demo:** [PaluScope on Streamlit](https://paluscope.streamlit.app)  
+**Repository:** [Explore PaluScope](https://github.com/ATTIOU19/PaluScope)
 
 ---
 
 ### 📊 Food Price Prediction in Benin
 
-> Projet de modélisation statistique des prix alimentaires au Bénin à partir de données du World Food Programme.
+> A statistical modelling project focused on food prices in Benin using World Food Programme data.
 
-**Problème :** analyser l'évolution des prix alimentaires à partir de données contextuelles.  
-**Objectif :** pratiquer l'analyse exploratoire, la modélisation statistique, la visualisation et l'interprétation des données.
+**Problem:** Analyse food-price patterns using contextual data.  
+**Goal:** Apply exploratory data analysis, statistical modelling, data visualization and interpretation.
 
 **Technologies:** `R` · `Data Analysis` · `EDA` · `Statistical Modeling` · `Data Visualization`
 
-**Repository:** <!-- À COMPLÉTER -->
+**Repository:** <!-- TO COMPLETE -->
 
 ---
 
 ### 🌐 360° Image Stitching Pipeline
 
-> Pipeline d'assemblage panoramique permettant de transformer des photographies avec recouvrement en une image équirectangulaire et interactive.
+> A panoramic assembly pipeline that transforms overlapping photographs into an equirectangular and interactive image.
 
-**Problème :** aligner, assembler et optimiser plusieurs images pour produire un panorama cohérent.  
-**Objectif :** étudier les homographies, la détection de points clés, le warping, le blending et la préparation d'assets pour une visionneuse 360°.
+**Problem:** Align, assemble and optimize multiple images to produce a coherent panorama.  
+**Goal:** Explore homographies, keypoint detection, warping, blending and asset preparation for a 360° viewer.
 
 **Technologies:** `Python` · `OpenCV` · `OpenCV Contrib` · `NumPy` · `Pillow` · `Three.js` · `Streamlit`
 
-**Repository:** [Explorer le pipeline 360°](https://github.com/ATTIOU19/Panorama_360-)
+**Repository:** [Explore the 360° pipeline](https://github.com/ATTIOU19/Panorama_360-)
 
 ---
 
 ### 🚗 Vehicle Tracking & Computer Vision
 
-> Application de détection et de suivi multi-objets de véhicules dans des vidéos routières.
+> A vehicle detection and multi-object tracking application for road videos.
 
-**Problème :** maintenir l'identité des véhicules malgré les occlusions, les intersections et les densités variables d'une circulation urbaine.  
-**Objectif :** combiner détection YOLO, suivi ByteTrack, visualisation des trajectoires et surveillance du trafic.
+**Problem:** Maintaining vehicle identities despite occlusions, intersections and varying traffic density.  
+**Goal:** Combine YOLO detection, ByteTrack tracking, trajectory visualization and traffic monitoring.
 
 **Technologies:** `YOLO` · `ByteTrack` · `OpenCV` · `Python` · `Streamlit`
 
-Le suivi peut devenir plus difficile dans les embouteillages, aux intersections ou lorsque plusieurs véhicules se chevauchent visuellement.
+Tracking becomes more challenging in traffic jams, intersections and when several vehicles visually overlap.
 
-**Repository:** [Explorer Vehicle Tracking](https://github.com/ATTIOU19/CarTrackingAMA)
+**Repository:** [Explore Vehicle Tracking](https://github.com/ATTIOU19/CarTrackingAMA)
 
 ---
 
 ### 🤖 Robotics & TinyML
 
-> Projet de robot mobile autonome explorant les techniques d'intelligence artificielle embarquée.
+> An autonomous mobile robot project exploring embedded artificial intelligence techniques.
 
-**Technologies prévues :** `ESP32` · `Embedded AI` · `TinyML` · `Obstacle Detection` · `Autonomous Robotics`
+**Expected technologies:** `ESP32` · `Embedded AI` · `TinyML` · `Obstacle Detection` · `Autonomous Robotics`
 
-**Repository:** <!-- À COMPLÉTER -->
+**Repository:** <!-- TO COMPLETE -->
 
 ---
 
-## 🏆 Événements & distinctions
+## 🏆 Events & Distinctions
 
-Les informations vérifiées sont actuellement ajoutées progressivement.
+Verified information will be added as supporting details become available.
 
-| Événement / Distinction | Date | Organisation |
+| Event / Distinction | Date | Organization |
 |---|---|---|
-| <!-- À COMPLÉTER --> | <!-- À COMPLÉTER --> | <!-- À COMPLÉTER --> |
+| <!-- TO COMPLETE --> | <!-- TO COMPLETE --> | <!-- TO COMPLETE --> |
 
 ---
 
-## 📜 Certifications obtenues
+## 📜 Certifications
 
-<!-- À COMPLÉTER -->
+<!-- TO COMPLETE -->
 
 ---
 
@@ -214,7 +213,7 @@ Les informations vérifiées sont actuellement ajoutées progressivement.
 
 ### GitHub Overview
 
-| Statistique | Valeur |
+| Statistic | Value |
 |---|---|
 | 📦 Public repositories | 14 |
 | ⭐ Total stars | 0 |
@@ -227,6 +226,6 @@ Les informations vérifiées sont actuellement ajoutées progressivement.
 <p>
   <a href="https://github.com/ATTIOU19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="mailto:kotcholenarccisea@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/LinkedIn-À%20compléter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn à compléter">
-  <img src="https://img.shields.io/badge/Website-À%20compléter-00FF41?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Website à compléter">
+  <img src="https://img.shields.io/badge/LinkedIn-TO%20COMPLETE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn to complete">
+  <img src="https://img.shields.io/badge/Website-TO%20COMPLETE-00FF41?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Website to complete">
 </p>
