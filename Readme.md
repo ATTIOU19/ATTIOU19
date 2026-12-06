@@ -140,8 +140,8 @@ Details to be added.
 | Statistic | Value |
 |---|---|
 | 📦 Public repositories | 14 |
-| ⭐ Total stars | 0 |
-| 👥 Followers | 0 |
+| ⭐ Total stars | 1 |
+| 👥 Followers | 1 |
 
 ---
 
@@ -149,6 +149,8 @@ Details to be added.
 
 <p>
   <a href="https://github.com/ATTIOU19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-narcisse-attiou-9b6641285/)
+  <a href="https://www.linkedin.com/in/k-narcisse-attiou-9b6641285/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
   <a href="mailto:attioukotchole@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
