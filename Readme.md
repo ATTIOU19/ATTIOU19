@@ -95,7 +95,12 @@ An intelligent, multilingual EdTech platform dedicated to mathematics learning f
 ### 🩸 PaluScope — Blood Smear Quality Analyzer
 A research prototype for analysing blood-smear image quality in the context of malaria, using computer-vision methods and a reproducible processing pipeline. This is a research and assistance prototype, not a certified medical device or validated diagnostic system.
 
-**Demo:** [PaluScope on Streamlit](https://paluscope.streamlit.app) · **Repository:** [Explore PaluScope](https://github.com/ATTIOU19/PaluScope
+**Demo:** [PaluScope on Streamlit](https://paluscope.streamlit.app) · **Repository:** [Explore PaluScope](https://github.com/ATTIOU19/PaluScope)
+
+### 💧 Equitable Water Distribution Under Uncertain Demand
+An optimisation project for fair water allocation across a distribution network when demand is uncertain. It combines quadratic optimisation with penalty-based projected gradient descent and Monte Carlo simulation for validation.
+
+**Repository:** [Explore Equitable Water Distribution](https://github.com/Omotolaaa7/equitable-water-distribution)
 
 ### 🌐 360° Image Stitching Pipeline
 A panoramic assembly pipeline that transforms overlapping photographs into an equirectangular and interactive image.
