@@ -121,7 +121,7 @@ An autonomous mobile robot project exploring embedded artificial intelligence te
 
 - 🌍 **Selected by UniPod Benin (UNDP)** to represent Benin at a pan-African AI innovation bootcamp in Conakry, Guinea (2025).
 - 🐍 **HackerRank — Python** certification.
-- 🤖 **AIMS AI/ML Hackathon participant**, organized by Mila, Queensland University of Technology (QUT), and Paseos/Land? — details to be confirmed.
+- 🤖 **AIMS AI/ML Hackathon 2025** participant; team member working on **Challenge 1** — [Hackathon repository](https://github.com/mila-studios/ai4h_aims-au/tree/729723f49df2b88b65c216596611764b87826bb6/hackathon-2025).
 - 🏅 **Excellence Certificate** for ranking Maths4World in the **Top 10 out of 600 applications** at the Sahel Tech Innovation 2026 challenge.
 
 ---
